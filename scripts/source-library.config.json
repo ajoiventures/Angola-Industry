@@ -1,0 +1,363 @@
+{
+  "amoeboidsPdfPath": "C:/Users/Paul Irumudomon/OneDrive/Desktop/Codex/Jobs/docs/consulting/Go-To-Market (GTM) Strategy 101_ A Beginner’s Guide _ Amoeboids.pdf",
+  "marketCompetitorNotesPath": "C:/Users/Paul Irumudomon/OneDrive/Desktop/Codex/Capoeira/99_research/market-and-competitor-notes.md",
+  "brazilAngolaCurriculumModelsPath": "C:/Users/Paul Irumudomon/OneDrive/Desktop/Codex/Capoeira/99_research/brazil-angola-curriculum-models.md",
+  "clientSources": [
+    {
+      "slug": "amoeboids_gtm",
+      "title": "Go-To-Market (GTM) Strategy 101: A Beginner's Guide | Amoeboids",
+      "type": "local PDF",
+      "owner": "strategy lead",
+      "dateAccessed": "2026-04-07",
+      "pathKey": "amoeboidsPdfPath",
+      "coreIdea": "Use this document as a practical GTM primer that helps frame market, offer, funnel, channel, and execution logic for a non-tech business context.",
+      "relevance": [
+        "supports the GTM master document",
+        "helps explain entry offer, segmentation, channel mix, and funnel stages",
+        "useful as a teaching source for non-consulting stakeholders reviewing the plan"
+      ],
+      "whereUsed": [
+        "00_gtm_strategy.md",
+        "05_marketing/gtm_channel_strategy.md",
+        "06_sales/gtm_funnel_playbook.md"
+      ],
+      "audience": [
+        "client-facing only as supporting logic",
+        "primarily internal as a GTM reference source"
+      ],
+      "caveats": [
+        "high confidence that it is a relevant GTM primer",
+        "automation should extract metadata and excerpts directly from the PDF whenever the source library is rebuilt"
+      ]
+    },
+    {
+      "slug": "palmares_orlando_site",
+      "title": "Capoeira Palmares Orlando website",
+      "type": "client asset / benchmark site",
+      "owner": "strategy lead",
+      "dateAccessed": "2026-04-07",
+      "urls": [
+        "https://capoeirapalmaresorlando.com/",
+        "https://capoeirapalmaresorlando.com/capoeira-classes-orlando",
+        "https://capoeirapalmaresorlando.com/faqs",
+        "https://capoeirapalmaresorlando.com/our-teachers",
+        "https://capoeirapalmaresorlando.com/mestre-no"
+      ],
+      "coreIdea": "The site proves strong lineage and cultural credibility, but it currently under-explains the beginner path, hides too much offer structure, and does not clearly separate class roles by day.",
+      "relevance": [
+        "primary basis for website-fix recommendations",
+        "source of current public schedule, language, and offer clarity gaps",
+        "anchor for conversion and trust analysis"
+      ],
+      "whereUsed": [
+        "00_ceo_recommendation.md",
+        "00_funnel_diagnostic.md",
+        "00_gtm_strategy.md",
+        "05_marketing/website-audit-and-fixes.md"
+      ],
+      "audience": [
+        "client-facing and internal"
+      ],
+      "caveats": [
+        "high confidence for public offer and messaging analysis",
+        "medium confidence for current operations because the site may lag behind internal reality"
+      ]
+    },
+    {
+      "slug": "market_competitor_notes",
+      "title": "Orlando market and competitor notes",
+      "type": "internal research note",
+      "owner": "strategy lead",
+      "dateAccessed": "2026-04-19",
+      "pathKey": "marketCompetitorNotesPath",
+      "coreIdea": "Local benchmark pricing and Orlando market signals support a Monday-first beginner offer positioned credibly against boutique fitness, yoga, martial arts, and culture-learning substitutes.",
+      "relevance": [
+        "supports TAM, SAM, SOM framing",
+        "supports pricing credibility",
+        "supports Orlando-specific GTM and website recommendations"
+      ],
+      "whereUsed": [
+        "00_market_model_tam_sam_som.md",
+        "02_offers/offers-and-pricing.md",
+        "05_marketing/orlando-local-acquisition.md"
+      ],
+      "audience": [
+        "internal and client-facing as supporting local fact base"
+      ],
+      "caveats": [
+        "strong as a planning note but still dependent on periodic benchmark refresh",
+        "should support local claims rather than replace direct client operating data"
+      ]
+    },
+    {
+      "slug": "brazil_angola_curriculum_models",
+      "title": "Brazil and Angola curriculum models synthesis",
+      "type": "internal research note",
+      "owner": "strategy lead",
+      "dateAccessed": "2026-04-19",
+      "pathKey": "brazilAngolaCurriculumModelsPath",
+      "coreIdea": "Brazil-linked Angola references consistently show that the art is taught as movement, music, ritual, history, and roda participation together, even when public-facing class structures are not explicit.",
+      "relevance": [
+        "supports the multi-dimensional curriculum thesis",
+        "supports disciple-path design beyond athletic skill alone",
+        "supports the argument for packaging without flattening lineage"
+      ],
+      "whereUsed": [
+        "03_curriculum/knowledge-map.md",
+        "03_curriculum/music-and-instrument-path.md",
+        "09_franchise/palmares-lineage-guardrails.md"
+      ],
+      "audience": [
+        "internal and client-facing as supporting curriculum rationale"
+      ],
+      "caveats": [
+        "this is an internal synthesis rather than a single official syllabus",
+        "lineage-specific approval is still required for local adoption"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "slug": "sales-growth",
+      "title": "Sales Growth",
+      "reference": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/how-we-help-clients/sales-and-channel-management",
+      "coreIdea": "Growth comes from improving the full selling system, not just top-of-funnel activity.",
+      "models": [
+        "sales architecture",
+        "channel management",
+        "capability building",
+        "disciplined execution against a few critical levers"
+      ],
+      "relevance": [
+        "supports Monday-first GTM",
+        "supports structured follow-up and conversion discipline",
+        "supports KPI management and operating rhythm"
+      ],
+      "whereUsed": [
+        "00_gtm_strategy.md",
+        "06_sales/gtm_funnel_playbook.md",
+        "07_operations/gtm_kpi_dashboard_spec.md"
+      ],
+      "caveat": "This is a sales-systems lens, not a substitute for local cultural and curriculum context."
+    },
+    {
+      "slug": "obviously-awesome",
+      "title": "Obviously Awesome",
+      "reference": "https://www.strandbooks.com/product/9781999023003",
+      "coreIdea": "Positioning fails when the audience cannot quickly understand what the offer is, who it is for, and why it is different.",
+      "models": [
+        "positioning components",
+        "category clarity",
+        "ideal customer fit",
+        "competitive alternatives"
+      ],
+      "relevance": [
+        "helps sharpen Monday as the entry category",
+        "clarifies how to explain Palmares versus yoga, boxing, and generic martial arts",
+        "supports message-house work"
+      ],
+      "whereUsed": [
+        "00_ceo_recommendation.md",
+        "00_gtm_strategy.md",
+        "05_marketing/gtm_message_house.md",
+        "05_marketing/gtm_segment_value_prop_matrix.md"
+      ],
+      "caveat": "Positioning clarity is necessary but not sufficient without operating discipline and retention systems."
+    },
+    {
+      "slug": "crossing-the-chasm",
+      "title": "Crossing the Chasm",
+      "reference": "https://books.google.com/books/about/Crossing_the_Chasm.html?id=XhK_QgAACAAJ",
+      "coreIdea": "Do not sell the full category to everyone at once. Win a specific first audience with a clear use case and a clear promise.",
+      "models": [
+        "early adopter sequencing",
+        "focused entry segment",
+        "whole-product thinking",
+        "reference-driven growth"
+      ],
+      "relevance": [
+        "supports marketing one entry product instead of the whole school",
+        "supports focusing on one cold-start segment before broadening",
+        "supports building proof before platform expansion"
+      ],
+      "whereUsed": [
+        "00_gtm_strategy.md",
+        "00_market_model_tam_sam_som.md",
+        "05_marketing/gtm_channel_strategy.md"
+      ],
+      "caveat": "The school is not a software startup, so the book should guide focus and sequencing, not be copied mechanically."
+    }
+  ],
+  "decks": [
+    {
+      "slug": "mckinsey-consumer-decision-journey",
+      "title": "The consumer decision journey",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-consumer-decision-journey",
+      "coreIdea": "Customer choice is a journey with evaluation, purchase, experience, loyalty, and advocacy loops.",
+      "useHere": "Map the Palmares funnel from social content to starter booking to 90-day retention and referral."
+    },
+    {
+      "slug": "mckinsey-new-consumer-decision-journey",
+      "title": "The new consumer decision journey",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-new-consumer-decision-journey",
+      "coreIdea": "Modern growth depends on reducing friction and strengthening loyalty loops.",
+      "useHere": "Strengthen repeat attendance, Sunday/Saturday retention, and referral logic."
+    },
+    {
+      "slug": "mckinsey-sales-and-channel-management",
+      "title": "Sales & Channel Management",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/how-we-help-clients/sales-and-channel-management",
+      "coreIdea": "Growth systems improve when channels, follow-up, and frontline execution are aligned.",
+      "useHere": "Structure Monday lead handling, class reminders, and conversion discipline."
+    },
+    {
+      "slug": "mckinsey-gtm-optimization",
+      "title": "Go-to-Market Optimization",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/solutions/periscope/solutions/sales-solutions/go-to-market-optimization",
+      "coreIdea": "Route-to-market choices should match the buying journey and the economics of each channel.",
+      "useHere": "Clarify how Instagram, website, text, and Saturday each play a different role."
+    },
+    {
+      "slug": "bain-gtm-strategy",
+      "title": "Go-to-Market Strategy",
+      "url": "https://www.bain.com/consulting-services/customer-strategy-and-marketing/go-to-market-strategy/",
+      "coreIdea": "GTM strategy should connect customer strategy, marketing, sales, and channel choices.",
+      "useHere": "Keep the Palmares plan from splitting marketing, sales, and class ops into separate silos."
+    },
+    {
+      "slug": "bain-gtm-transformation",
+      "title": "Go-to-Market Transformation",
+      "url": "https://www.bain.com/consulting-services/customer-strategy-and-marketing/go-to-market-strategy/go-to-market-transformation/",
+      "coreIdea": "GTM change fails without execution discipline, decision clarity, and operating rhythm.",
+      "useHere": "Support the wave plan and weekly KPI review cadence."
+    },
+    {
+      "slug": "bain-tech-and-data-gtm",
+      "title": "A Go-to-Market Strategy Powered by Tech and Data",
+      "url": "https://www.bain.com/how-we-help/a-go-to-market-strategy-powered-by-tech-and-data/",
+      "coreIdea": "Even small GTM systems improve when data and process are used to focus effort.",
+      "useHere": "Support dashboard design, no-show recovery, and smarter lead follow-up."
+    },
+    {
+      "slug": "bcg-gtm-strategy",
+      "title": "Go-to-Market Strategy for Emerging Markets",
+      "url": "https://www.bcg.com/capabilities/international-business/go-to-market",
+      "coreIdea": "GTM design must reflect fragmented demand, constrained resources, and front-line realities.",
+      "useHere": "Helpful as a reminder that Palmares needs a lean, practical GTM, not enterprise complexity."
+    },
+    {
+      "slug": "bcg-six-winning-gtm-strategies",
+      "title": "Six Winning GTM Strategies for Emerging Economies",
+      "url": "https://www.bcg.com/publications/2025/six-winning-gtm-strategies-for-emerging-economies",
+      "coreIdea": "Winning GTM models match local market conditions and simplify tradeoffs.",
+      "useHere": "Support the argument for focus, not overbuilt programming."
+    },
+    {
+      "slug": "ey-corporate-and-growth-strategy",
+      "title": "Corporate and Growth Strategy",
+      "url": "https://www.ey.com/en_us/services/strategy/corporate-growth-strategy",
+      "coreIdea": "Growth strategy should connect market opportunity, strategic fit, and execution feasibility.",
+      "useHere": "Support the TAM, growth horizon, and platform logic in the executive narrative."
+    }
+  ],
+  "frameworks": {
+    "Strategy": [
+      {
+        "name": "MECE issue tree",
+        "use": "Use to structure the diagnosis across demand, offer, conversion, retention, and scale."
+      },
+      {
+        "name": "Strategic choice cascade",
+        "use": "Use to define where Palmares Orlando should play and how it should win."
+      },
+      {
+        "name": "Three Horizons",
+        "use": "Use to separate flagship proof-of-model, near-term extensions, and long-term platform bets."
+      },
+      {
+        "name": "Capabilities-driven strategy",
+        "use": "Use to anchor growth in what Palmares actually does better than adjacent substitutes."
+      },
+      {
+        "name": "Value creation tree",
+        "use": "Use to connect activities to economic outcomes."
+      }
+    ],
+    "GTM": [
+      {
+        "name": "Consumer decision journey",
+        "use": "Use to map how a cold lead moves from awareness to membership and referral."
+      },
+      {
+        "name": "Jobs to Be Done",
+        "use": "Use to define what each segment is really hiring Monday to do."
+      },
+      {
+        "name": "Need-based segmentation",
+        "use": "Use to organize demand by goals rather than demographics alone."
+      },
+      {
+        "name": "Pricing architecture",
+        "use": "Use to structure the starter path, monthly plans, and full-system offer cleanly."
+      },
+      {
+        "name": "Good-better-best packaging",
+        "use": "Use to present choices without overwhelming the buyer."
+      },
+      {
+        "name": "Channel strategy",
+        "use": "Use to define the role of Instagram, website, text, partnerships, and Saturday."
+      }
+    ],
+    "Retention": [
+      {
+        "name": "Activation milestones",
+        "use": "Use to define the behaviors that predict stickiness in the first 30 days."
+      },
+      {
+        "name": "Cohort retention analysis",
+        "use": "Use to isolate where students drop by join month and pathway."
+      },
+      {
+        "name": "Referral flywheel",
+        "use": "Use to formalize when and how the school asks happy students to bring others."
+      },
+      {
+        "name": "Net Promoter System",
+        "use": "Use to identify promoter moments and churn risks."
+      }
+    ],
+    "Operating Model": [
+      {
+        "name": "RAPID decision rights",
+        "use": "Use to clarify who recommends, decides, and executes changes."
+      },
+      {
+        "name": "Fit for Growth",
+        "use": "Use to keep scarce time and resources focused on the few highest-leverage moves."
+      },
+      {
+        "name": "Capacity utilization model",
+        "use": "Use to decide when schedule expansion or a second location is justified."
+      }
+    ],
+    "Curriculum And Scale": [
+      {
+        "name": "Skills matrix",
+        "use": "Use to define what 'ready' means at each local training stage."
+      },
+      {
+        "name": "Stage-gate progression",
+        "use": "Use to control Tuesday and Thursday unlocks."
+      },
+      {
+        "name": "Apprenticeship ladder",
+        "use": "Use to create the path from advanced practitioner to disciple to assistant."
+      },
+      {
+        "name": "Service blueprint",
+        "use": "Use to map the full student experience from first click through long-term belonging."
+      }
+    ]
+  }
+}

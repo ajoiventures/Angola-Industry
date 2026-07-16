@@ -1,0 +1,15 @@
+{
+  "name": "capoeira-palmares-orlando-strategy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:sources": "node scripts/build-source-library.mjs",
+    "build:workspace": "node scripts/build-source-library.mjs",
+    "wire:obsidian": "node scripts/obsidian-wire-up.mjs",
+    "build:site": "python local_site/build_site.py"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.4"
+  }
+}

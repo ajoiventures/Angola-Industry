@@ -1,0 +1,10 @@
+{
+  "group_name": "example-content-group",
+  "source_path": "C:/absolute/path/to/content-group",
+  "publish": true,
+  "default_status": "canonical",
+  "default_surface": "main",
+  "section_label": "Example Section",
+  "route_prefix": "example-section",
+  "notes": "Use validate, intake dry-run, and intake apply before changing live publishing behavior."
+}
