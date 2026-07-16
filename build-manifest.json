@@ -1,0 +1,17 @@
+{
+  "build_time": "2026-07-16T19:43:20.160523",
+  "source_root": "C:\\Projects\\Angola Industry",
+  "site_root": "C:\\Projects\\Angola Industry\\local_site",
+  "site_output": "C:\\Projects\\Angola Industry\\local_site\\output",
+  "total_markdown_files": 240,
+  "published_pages": 237,
+  "skipped_folders": [
+    ".git",
+    ".obsidian",
+    "__pycache__",
+    "node_modules",
+    "output"
+  ],
+  "missing_links_count": 0,
+  "source_only_links_count": 289
+}
